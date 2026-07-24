@@ -1,0 +1,33 @@
+id: ML-03
+name: LEOFLOW-OPT
+category: ML
+positioning: "Mission resource optimization for LEO constellations"
+rebrand_from:
+  - ashishpatel26/500-AI-Agents-Projects
+  - ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code
+  - sriramojuashwinkumar-svg/awesome-quantum-software
+problem:
+  - Optimize downlink windows, compute budget, and battery usage.
+fusion:
+  classical_core:
+    - constrained optimization model
+    - demand forecasting model
+  agent_layer:
+    - schedule negotiation swarm (ops, payload, comms agents)
+  quantum_layer:
+    - hybrid solver adapter for combinatorial slot assignment
+interfaces:
+  input:
+    - pass_windows
+    - payload_queue
+    - battery_state
+    - bandwidth_limits
+  output:
+    - optimized_schedule
+    - expected_utilization
+    - conflict_report
+kpis:
+  - resource_utilization
+  - schedule_conflicts
+  - missed_tasks
+  - solver_time

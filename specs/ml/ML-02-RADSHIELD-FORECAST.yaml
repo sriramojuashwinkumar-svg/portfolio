@@ -1,0 +1,29 @@
+id: ML-02
+name: RADSHIELD-FORECAST
+category: ML
+positioning: "Radiation event forecasting for spacecraft health protection"
+rebrand_from:
+  - ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code
+  - sriramojuashwinkumar-svg/awesome-quantum-software
+problem:
+  - Forecast radiation spikes and estimate component stress risk.
+fusion:
+  classical_core:
+    - time-series forecaster
+    - anomaly detector
+  quantum_layer:
+    - QAOA-inspired threshold optimization for alert policy tuning
+interfaces:
+  input:
+    - solar_activity_series
+    - magnetosphere_indices
+    - sensor_health
+  output:
+    - rad_risk_horizon
+    - confidence
+    - mitigations
+kpis:
+  - mae
+  - rmse
+  - early_warning_recall
+  - false_alarm_rate

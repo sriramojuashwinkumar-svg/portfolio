@@ -1,0 +1,29 @@
+systems:
+  - id: ML-01
+    name: ORBITRISK-QML
+    sources:
+      - "500-AI-ML-DL-CV-NLP projects: tabular ML baselines"
+      - "500-AI-Agents projects: autonomous monitoring workflow"
+      - "awesome-quantum-software: quantum kernel/classifier candidates"
+  - id: ML-02
+    name: RADSHIELD-FORECAST
+    sources:
+      - "500-AI-ML-DL-CV-NLP projects: time series forecasting"
+      - "awesome-quantum-software: hybrid optimization libraries"
+  - id: ML-03
+    name: LEOFLOW-OPT
+    sources:
+      - "500-AI-Agents projects: multi-agent negotiation flows"
+      - "500-AI-ML-DL-CV-NLP projects: optimization + forecasting"
+      - "awesome-quantum-software: combinatorial optimization solvers"
+  - id: ML-04
+    name: COSMICMAINT-PRED
+    sources:
+      - "500-AI-ML-DL-CV-NLP projects: predictive maintenance models"
+      - "500-AI-Agents projects: workflow orchestration"
+  - id: ML-05
+    name: OFFSHORE-AEROGRID-INTEL
+    sources:
+      - "500-AI-Agents projects: orchestration and planning patterns"
+      - "500-AI-ML-DL-CV-NLP projects: risk/logistics prediction"
+      - "awesome-quantum-software: route optimization components"

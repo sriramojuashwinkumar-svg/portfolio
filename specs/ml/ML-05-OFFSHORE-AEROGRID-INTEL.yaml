@@ -1,0 +1,34 @@
+id: ML-05
+name: OFFSHORE-AEROGRID-INTEL
+category: ML
+positioning: "AI risk and logistics intelligence for offshore-aerospace integrated ops"
+rebrand_from:
+  - ashishpatel26/500-AI-Agents-Projects
+  - ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code
+problem:
+  - Predict supply, weather-induced delay, and operational risk across offshore + aerospace assets.
+fusion:
+  classical_core:
+    - demand and delay prediction models
+    - geospatial risk model
+  agent_layer:
+    - logistics agent
+    - route-risk agent
+    - compliance agent
+  quantum_layer:
+    - route optimization adapter via hybrid quantum solver
+interfaces:
+  input:
+    - weather_stream
+    - vessel_flight_schedule
+    - inventory_state
+    - regulation_context
+  output:
+    - delay_risk
+    - route_plan
+    - inventory_actions
+kpis:
+  - on_time_rate
+  - stockout_rate
+  - risk_reduction
+  - planning_latency

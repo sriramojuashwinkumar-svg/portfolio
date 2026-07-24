@@ -1,0 +1,31 @@
+id: ML-04
+name: COSMICMAINT-PRED
+category: ML
+positioning: "Predictive maintenance intelligence for satellite subsystems"
+rebrand_from:
+  - ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code
+  - ashishpatel26/500-AI-Agents-Projects
+problem:
+  - Predict subsystem failures and recommend maintenance actions.
+fusion:
+  classical_core:
+    - survival model
+    - failure classification model
+  agent_layer:
+    - maintenance planner agent
+    - evidence summarizer agent
+  quantum_layer:
+    - optional quantum feature transform for failure mode separability
+interfaces:
+  input:
+    - subsystem_telemetry
+    - event_logs
+    - lifecycle_metadata
+  output:
+    - failure_probability
+    - remaining_useful_life
+    - maintenance_plan
+kpis:
+  - pr_auc
+  - rul_error
+  - lead_time_gain
